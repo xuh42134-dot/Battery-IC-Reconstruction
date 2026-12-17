@@ -1,6 +1,6 @@
 # Battery IC reconstruction
 
-Companion materials for *Auditing Time-Series Reconstruction and Feature Fidelity for Battery State-of-Health Estimation* by Hao Xu, Le Sun, Zhiguo Qu, Yanchun Zhang, and Ghulam Muhammad.
+Companion materials for *Auditing Time-Series Reconstruction and Feature Fidelity for Battery State-of-Health Estimation* by Hao Xu, Le Sun, Zhiguo Qu, Yimin Yu,Yanchun Zhang, and Ghulam Muhammad.
 
 - [Supplementary materials](Supplementary_Materials.pdf) provides the additional methods and results.
 - [Supplementary File S1](Supplementary_File_S1.zip) contains the experimental code, processed inputs, configurations, and saved results.
